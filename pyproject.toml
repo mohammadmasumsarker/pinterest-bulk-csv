@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pinterest-bulk-csv"
+version = "1.0.0"
+description = "Build a Pinterest bulk-upload CSV from a blog feed, sitemap, or CSV — free, no API key"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Masum Sarker" }]
+
+[project.scripts]
+pinterest-bulk-csv = "pinterest_bulk_csv:main"
+
+[tool.setuptools]
+py-modules = ["pinterest_bulk_csv"]
